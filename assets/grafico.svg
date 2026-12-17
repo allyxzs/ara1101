@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-label="Sleep hygiene score components">
+<rect width="880" height="460" fill="#070818"/>
+<path d="M64 18a26 26 0 1 0 14 36A21 21 0 0 1 64 18z" fill="#a855f7"/>
+<text x="96" y="38" fill="#eef0ff" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1101 · Healthy Sleep Guide — score 39.5/100</text>
+<text x="96" y="60" fill="#a5a8d8" font-family="system-ui,sans-serif" font-size="13">Fictional demo night · 2026-12-17 · 00:40 → 06:50 · estimated sleep 315 min · 3.5 cycles</text>
+<g font-family="system-ui,sans-serif">
+<line x1="190.0" y1="84" x2="190.0" y2="414" stroke="#2a2860" stroke-width="1"/><text x="190.0" y="438" fill="#a5a8d8" font-size="12" text-anchor="middle">0%</text>
+<line x1="340.0" y1="84" x2="340.0" y2="414" stroke="#2a2860" stroke-width="1"/><text x="340.0" y="438" fill="#a5a8d8" font-size="12" text-anchor="middle">25%</text>
+<line x1="490.0" y1="84" x2="490.0" y2="414" stroke="#2a2860" stroke-width="1"/><text x="490.0" y="438" fill="#a5a8d8" font-size="12" text-anchor="middle">50%</text>
+<line x1="640.0" y1="84" x2="640.0" y2="414" stroke="#2a2860" stroke-width="1"/><text x="640.0" y="438" fill="#a5a8d8" font-size="12" text-anchor="middle">75%</text>
+<line x1="790.0" y1="84" x2="790.0" y2="414" stroke="#2a2860" stroke-width="1"/><text x="790.0" y="438" fill="#a5a8d8" font-size="12" text-anchor="middle">100%</text>
+<text x="176" y="116.5" fill="#eef0ff" font-size="14" text-anchor="end">Duration</text>
+<rect x="190" y="95.5" width="600" height="31.9" rx="9" fill="#171640"/>
+<rect x="190" y="95.5" width="450.0" height="31.9" rx="9" fill="#818cf8"/>
+<text x="652.0" y="116.5" fill="#eef0ff" font-size="13.5" font-weight="bold">22.5/30</text>
+<text x="176" y="171.5" fill="#eef0ff" font-size="14" text-anchor="end">Regular schedule</text>
+<rect x="190" y="150.6" width="600" height="31.9" rx="9" fill="#171640"/>
+<rect x="190" y="150.6" width="280.2" height="31.9" rx="9" fill="#a855f7"/>
+<text x="482.2" y="171.5" fill="#eef0ff" font-size="13.5" font-weight="bold">7/15</text>
+<text x="176" y="226.5" fill="#eef0ff" font-size="14" text-anchor="end">Caffeine timing</text>
+<rect x="190" y="205.6" width="600" height="31.9" rx="9" fill="#171640"/>
+<rect x="190" y="205.6" width="240.0" height="31.9" rx="9" fill="#a855f7"/>
+<text x="442.0" y="226.5" fill="#eef0ff" font-size="13.5" font-weight="bold">6/15</text>
+<text x="176" y="281.5" fill="#eef0ff" font-size="14" text-anchor="end">Screens before bed</text>
+<rect x="190" y="260.6" width="600" height="31.9" rx="9" fill="#171640"/>
+<rect x="190" y="260.6" width="79.8" height="31.9" rx="9" fill="#fb7185"/>
+<text x="281.8" y="281.5" fill="#eef0ff" font-size="13.5" font-weight="bold">2/15</text>
+<text x="176" y="336.5" fill="#eef0ff" font-size="14" text-anchor="end">Naps</text>
+<rect x="190" y="315.6" width="600" height="31.9" rx="9" fill="#171640"/>
+<rect x="190" y="315.6" width="0.0" height="31.9" rx="9" fill="#fb7185"/>
+<text x="202.0" y="336.5" fill="#eef0ff" font-size="13.5" font-weight="bold">0/10</text>
+<text x="176" y="391.5" fill="#eef0ff" font-size="14" text-anchor="end">Routine &amp; room</text>
+<rect x="190" y="370.6" width="600" height="31.9" rx="9" fill="#171640"/>
+<rect x="190" y="370.6" width="79.8" height="31.9" rx="9" fill="#fb7185"/>
+<text x="281.8" y="391.5" fill="#eef0ff" font-size="13.5" font-weight="bold">2/15</text>
+</g>
+</svg>
