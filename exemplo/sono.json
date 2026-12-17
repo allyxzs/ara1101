@@ -1,0 +1,19 @@
+{
+  "bedtime": "23:15",
+  "wakeTime": "06:45",
+  "ageGroup": "adult",
+  "sleepLatencyMin": 20,
+  "awakenings": 1,
+  "awakeMinutesDuringNight": 10,
+  "caffeineMg": 160,
+  "lastCaffeineTime": "14:30",
+  "screenMinutesLastHour": 25,
+  "napMinutes": 20,
+  "napStartTime": "13:30",
+  "exerciseMinutes": 35,
+  "alcoholDrinks": 0,
+  "heavyMealBeforeBed": false,
+  "roomTempC": 19,
+  "bedtimeVariationMin": 45,
+  "morningLight": true
+}
